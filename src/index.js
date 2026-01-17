@@ -3,11 +3,17 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+// import * as serviceWorker from './serviceWorker';
+import reducer, { initialState } from './reducer';
+import { StateProvider } from './StateProvider';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <StateProvider initialState={initialState} reducer={reducer}>
+      {/* brought reducer and initialState from reducer (on line 7) and passed it into StateProvider which then finally uses useReducer*/}
+      <App />
+    </StateProvider>
   </React.StrictMode>
 );
 

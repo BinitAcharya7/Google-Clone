@@ -1,0 +1,107 @@
+.searchPage__logo {
+    object-fit: contain;
+    height: 50px;
+    margin-right: 50px;
+}
+
+.searchPage__header {
+    display: flex;
+    top: 0;
+    position: sticky;
+    background-color: white;
+    z-index: 100;
+    align-items: flex-start;
+    padding: 30px;
+    border-bottom: 1px solid lightgray;
+}
+
+.searchPage__headerBody > .searchbar > .search__input {
+    margin-top: 0;
+    margin: unset;
+    width: unset;
+    max-width: unset;
+} 
+
+.searchPage__options {
+    display: flex;
+    align-items: center;
+    color: gray;
+}
+
+.searchPage__optionsRight, .searchPage__optionsLeft {
+    display: flex;
+}
+
+.searchPage__optionsRight a, .searchPage__optionsLeft a {
+    text-decoration: none;
+    color: gray;
+}
+
+.searchPage__optionsRight {
+    margin-left: 80px;
+}
+
+.searchPage__option {
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.searchPage__option a {
+    margin-left: 5px;
+}
+
+.searchPage__results {
+    margin-top: 20px;
+    margin-left: 240px;
+    max-width: 666px;
+    margin-bottom: 100px;
+}
+
+.searchPage__resultCount {
+    font-size: 14px;
+    color: #70757a;
+}
+
+.searchPage__result {
+    margin: 40px 0;
+}
+
+.searchPage__resultTitle {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.searchPage__resultTitle:hover {
+    text-decoration: underline;
+}
+
+.searchPage__resultTitle > h2 {
+    font-weight: 500; /* have to specifically target h2 since just setting it on parent on line 72 wouldnt make it inherit that at all. css inheritance only works if the child's specs don't overwrite the parent's###*/
+}
+
+.searchPage__siteTitle {
+    text-decoration: none;
+}
+
+.searchPage__linkHead {
+    display: flex;
+    flex-direction: column;
+}
+
+.searchPage__linkContainer {
+    display: flex;
+}
+
+.searchPage__resultSnippet {
+    margin-top: 10px;
+}
+
+.searchPage__resultImage {
+    object-fit: cover;
+    height: 30px;
+    width: 30px;
+    margin-right: 10px;
+    transform: translateY(20%);
+    border-radius: 100px;
+}
